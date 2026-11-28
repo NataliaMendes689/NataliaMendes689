@@ -1,7 +1,7 @@
 <h1 align="center">Natalia Mendes</h1>
 
 <p align="center">
-  <b>Software Development</b> · .NET · PostgreSQL & Oracle PL/SQL · Docker & CI/CD<br/>
+  <b>Software Development</b> · .NET & Java · PostgreSQL & Oracle PL/SQL · Docker & CI/CD<br/>
   <b>Microservices & Industrial Automation</b>
 </p>
 
@@ -46,6 +46,8 @@ that keeps the systems running.
 <div align="center">
   <img height="48" width="52" alt="C#" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
   <img height="48" width="52" alt=".NET" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />
+  <img height="48" width="52" alt="Java" title="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
+  <img height="48" width="52" alt="Spring" title="Spring" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" />
   <img height="48" width="52" alt="PostgreSQL" title="PostgreSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
   <img height="48" width="52" alt="Oracle" title="Oracle PL/SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" />
   <img height="48" width="52" alt="RabbitMQ" title="RabbitMQ" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" />
@@ -56,7 +58,9 @@ that keeps the systems running.
 
 <p align="center">
   <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square" alt="REST APIs" />
+  <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
 </p>
 
@@ -89,10 +93,30 @@ and are getting more attention every year.
 
 <br/>
 
+### 📚 Career Tracks & Extra Training
+
+| Track | Scope & Status | Source |
+| --- | --- | --- |
+| **Back-End .NET Career — Level 1** (OOP, Data & Web) | 161 hours · 17 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/9d41f751-7c39-496e-b7c4-a5675fc864fc) | Alura · 2026 |
+| **Back-End .NET Career — Level 2** (Performance, Testing & Advanced Architecture) | 16/16 released courses completed (awaiting unreleased AI module & checkpoint) | Alura · 2026 |
+| **Back-End .NET Career — Level 3** (Microservices, Cloud & Technical Leadership) | 143 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d376b811-e204-439f-8d04-5cfa127b855d) | Alura · 2026 |
+| **Back-End Java Career — Level 1** (Web Applications with Java & Spring) | 164 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d73539d5-6400-4412-9ca1-f2e5e28fbdc8) | Alura · 2026 |
+
+The **Back-End .NET Career** spans the full three-level track — from OOP, Web APIs
+and Identity through memory/async performance, SOLID, refactoring, automated testing,
+ASP.NET Core security, Docker/CI/CD, Clean Architecture, strategic & tactical DDD,
+Kubernetes and microservices deployed to Azure and AWS. The **Back-End Java Career**
+extends that foundation into Java, Spring Boot, Spring Data JPA, automated testing
+and containerised backend delivery, alongside ongoing work with Spring Security,
+Spring Cloud microservices and AWS CDK.
+
+<br/>
+
 ### 📁 On this account
 
-Study and coursework repositories. Professional work is proprietary and not published
-here.
+Study and coursework repositories — including [`Jorned`](https://github.com/NataliaMendes689/Jorned)
+for .NET, Java, SQL and infrastructure projects. Professional work is proprietary and
+not published here.
 
 <br/>
 
