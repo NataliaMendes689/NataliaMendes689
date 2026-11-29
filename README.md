@@ -226,6 +226,12 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
     </td>
   </tr>
 </table>
+<p align="center">
+  <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/Estacionamento">
+    <img src="assets/capas/13-estacionamento-dotnet.png" width="49%" alt="Estacionamento .NET" />
+  </a><br/>
+  <b>Estacionamento .NET</b> — C#, .NET 10, Mercosul Plates, Pricing Policies &amp; xUnit
+</p>
 </details>
 
 <br/>
