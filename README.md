@@ -1,7 +1,7 @@
 <h1 align="center">Natalia Mendes</h1>
 
 <p align="center">
-  <b>Software Development</b> · .NET & Java · PostgreSQL & Oracle PL/SQL · Docker & CI/CD<br/>
+  <b>Software Development Engineer</b> · .NET & Java · PostgreSQL & Oracle PL/SQL · Docker & CI/CD<br/>
   <b>Microservices & Industrial Automation</b>
 </p>
 
@@ -80,7 +80,8 @@ that keeps the systems running.
 
 | | |
 | --- | --- |
-| **Analysis and Systems Development** — CST | Faculdade de Tecnologia de Sorocaba |
+| **Analysis and Systems Development** — CST (In progress) | UNISA — Universidade Santo Amaro |
+| **Analysis and Systems Development** — Foundation coursework | FATEC Sorocaba |
 | **Electronics Technician** | IFSP — Instituto Federal de São Paulo |
 
 The electronics background is why the shop floor is not a black box to me: before
@@ -129,13 +130,103 @@ APIs and modular AWS Terraform IaC.
 
 <br/>
 
-### 📁 On this account
+### 🚀 Featured Projects
 
-Study and coursework repositories — including [`Jorned`](https://github.com/NataliaMendes689/Jorned)
-for .NET, Java (Spring Boot, reactive Quarkus/GraalVM/JFR & messaging), Go, SQL and
-Terraform infrastructure projects, and [`Faculdade`](https://github.com/NataliaMendes689/Faculdade)
-for CS/ADS degree coursework in C, C#, Java and Python. Professional work is
-proprietary and not published here.
+Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689/Jorned), [`Infrastructure`](https://github.com/NataliaMendes689/Infrastructure) and [`Faculdade`](https://github.com/NataliaMendes689/Faculdade). Professional work is proprietary and not published here.
+
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/BankingService">
+        <img src="assets/capas/01-banking-ecosystem-quarkus.png" width="100%" alt="Banking Ecosystem" />
+      </a><br/>
+      <b>Banking Ecosystem</b> — Quarkus, Kafka Avro, Redis, OpenTelemetry &amp; JFR
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/ReservaSalasMicrosservicos">
+        <img src="assets/capas/02-reservasalas-microservices.png" width="100%" alt="ReservaSalas Microservices" />
+      </a><br/>
+      <b>ReservaSalas Microservices</b> — Spring Boot, JWT/2FA, RabbitMQ &amp; Kubernetes
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/AluraFood">
+        <img src="assets/capas/03-alurafood-spring-cloud-aws.png" width="100%" alt="AluraFood &amp; AWS CDK" />
+      </a><br/>
+      <b>AluraFood &amp; AWS CDK</b> — Spring Cloud, RabbitMQ DLQ &amp; ECS Fargate
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/ApiMarketPlace">
+        <img src="assets/capas/06-apimarketplace-hexagonal.png" width="100%" alt="ApiMarketPlace Hexagonal" />
+      </a><br/>
+      <b>ApiMarketPlace Hexagonal</b> — Clean Architecture, MapStruct &amp; Testcontainers
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/Alura/Carreira">
+        <img src="assets/capas/05-cursosonline-dotnet.png" width="100%" alt="CursosOnline API" />
+      </a><br/>
+      <b>CursosOnline API</b> — C#, .NET, Entity Framework Core &amp; Docker
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Infrastructure">
+        <img src="assets/capas/08-aws-wordpress-iac-terraform.png" width="100%" alt="AWS WordPress IaC" />
+      </a><br/>
+      <b>AWS WordPress IaC</b> — Terraform, Ansible, Prometheus &amp; Grafana
+    </td>
+  </tr>
+</table>
+
+<details>
+<summary><b>📂 More Projects (Security, Go, Python/Flask, C17, SQL &amp; .NET 10)</b></summary>
+<br/>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/ForumHub">
+        <img src="assets/capas/04-forumhub-spring-security.png" width="100%" alt="ForumHub API" />
+      </a><br/>
+      <b>ForumHub API</b> — Spring Security, OAuth2, JWT &amp; 2FA
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Go/IntegracaoContinua">
+        <img src="assets/capas/07-go-alunos-ci.png" width="100%" alt="Go Alunos API" />
+      </a><br/>
+      <b>Go Alunos API</b> — Go 1.22, Gin, GORM, PostgreSQL &amp; CI
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Unisa/Projeto%20Integrador%20-%20Programação%20WEB">
+        <img src="assets/capas/09-calc3d-flask-python.png" width="100%" alt="Calc3D Web" />
+      </a><br/>
+      <b>Calc3D Web</b> — Python, Flask, SQLite &amp; Pytest
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Estrutura%20de%20Dados%20-%20C/melhorando-repos">
+        <img src="assets/capas/10-estrutura-dados-c17-topk.png" width="100%" alt="Top-K Engine C17" />
+      </a><br/>
+      <b>Top-K Engine C17</b> — FNV-1a Hash Table, Min-Heap &amp; Valgrind
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/SQL/melhorando-repos">
+        <img src="assets/capas/11-sql-3fn-analytics.png" width="100%" alt="SQL 3FN Analytics" />
+      </a><br/>
+      <b>SQL 3FN Analytics</b> — Normalized 3NF, CTEs &amp; Window Functions
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Linguagem%20de%20Programação%20II%20-%20C%23">
+        <img src="assets/capas/12-dotnet10-payroll-toolkit.png" width="100%" alt="Payroll &amp; Toolkit .NET 10" />
+      </a><br/>
+      <b>Payroll &amp; Toolkit .NET 10</b> — Clean Domain, Span &amp; xUnit
+    </td>
+  </tr>
+</table>
+</details>
 
 <br/>
 
