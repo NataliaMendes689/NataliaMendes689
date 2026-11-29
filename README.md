@@ -59,6 +59,11 @@ that keeps the systems running.
 <p align="center">
   <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white" alt="Quarkus" />
+  <img src="https://img.shields.io/badge/GraalVM%20Native-F29111?style=flat-square&logo=openjdk&logoColor=white" alt="GraalVM Native" />
+  <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
+  <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square" alt="REST APIs" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
@@ -106,17 +111,19 @@ The **Back-End .NET Career** spans the full three-level track — from OOP, Web 
 and Identity through memory/async performance, SOLID, refactoring, automated testing,
 ASP.NET Core security, Docker/CI/CD, Clean Architecture, strategic & tactical DDD,
 Kubernetes and microservices deployed to Azure and AWS. The **Back-End Java Career**
-extends that foundation into Java, Spring Boot, Spring Data JPA, automated testing
-and containerised backend delivery, alongside ongoing work with Spring Security,
-Spring Cloud microservices and AWS CDK.
+extends that foundation into Java, Spring Boot, Spring Security (JWT/OAuth2/2FA), Spring
+Data JPA, Spring Cloud microservices, RabbitMQ and Apache Kafka (Avro / Schema Registry),
+reactive applications with Quarkus (`Uni`/`Multi`), Redis caching, GraalVM Native Image
+(AoT), automated & integration testing (MapStruct, Testcontainers, WireMock), Go/Gin CI,
+and AWS CDK infrastructure.
 
 <br/>
 
 ### 📁 On this account
 
 Study and coursework repositories — including [`Jorned`](https://github.com/NataliaMendes689/Jorned)
-for .NET, Java, SQL and infrastructure projects. Professional work is proprietary and
-not published here.
+for .NET, Java (Spring Boot & reactive Quarkus/GraalVM), Go, SQL and infrastructure
+projects. Professional work is proprietary and not published here.
 
 <br/>
 
