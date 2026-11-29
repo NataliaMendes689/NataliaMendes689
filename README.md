@@ -180,7 +180,7 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
 </table>
 
 <details>
-<summary><b>📂 More Projects (Security, Go, Python/Flask, C17, SQL &amp; .NET 10)</b></summary>
+<summary><b>📂 More Projects (Security, .NET 10, Python/Flask, Go, C17 &amp; SQL)</b></summary>
 <br/>
 <table>
   <tr>
@@ -191,10 +191,10 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
       <b>ForumHub API</b> — Spring Security, OAuth2, JWT &amp; 2FA
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Go/IntegracaoContinua">
-        <img src="assets/capas/07-go-alunos-ci.png" width="100%" alt="Go Alunos API" />
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/Estacionamento">
+        <img src="assets/capas/13-estacionamento-dotnet.png" width="100%" alt="Estacionamento .NET" />
       </a><br/>
-      <b>Go Alunos API</b> — Go 1.22, Gin, GORM, PostgreSQL &amp; CI
+      <b>Estacionamento .NET 10</b> — Mercosul Plates, Pricing Policies &amp; xUnit
     </td>
   </tr>
   <tr>
@@ -205,18 +205,18 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
       <b>Calc3D Web</b> — Python, Flask, SQLite &amp; Pytest
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Estrutura%20de%20Dados%20-%20C/melhorando-repos">
-        <img src="assets/capas/10-estrutura-dados-c17-topk.png" width="100%" alt="Top-K Engine C17" />
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Go/IntegracaoContinua">
+        <img src="assets/capas/07-go-alunos-ci.png" width="100%" alt="Go Alunos API" />
       </a><br/>
-      <b>Top-K Engine C17</b> — FNV-1a Hash Table, Min-Heap &amp; Valgrind
+      <b>Go Alunos API</b> — Go 1.22, Gin, GORM, PostgreSQL &amp; CI
     </td>
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/SQL/melhorando-repos">
-        <img src="assets/capas/11-sql-3fn-analytics.png" width="100%" alt="SQL 3FN Analytics" />
+      <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Estrutura%20de%20Dados%20-%20C/melhorando-repos">
+        <img src="assets/capas/10-estrutura-dados-c17-topk.png" width="100%" alt="Top-K Engine C17" />
       </a><br/>
-      <b>SQL 3FN Analytics</b> — Normalized 3NF, CTEs &amp; Window Functions
+      <b>Top-K Engine C17</b> — FNV-1a Hash Table, Min-Heap &amp; Valgrind
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Linguagem%20de%20Programação%20II%20-%20C%23">
@@ -227,10 +227,10 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
   </tr>
 </table>
 <p align="center">
-  <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/Estacionamento">
-    <img src="assets/capas/13-estacionamento-dotnet.png" width="49%" alt="Estacionamento .NET" />
+  <a href="https://github.com/NataliaMendes689/Jorned/tree/main/SQL/melhorando-repos">
+    <img src="assets/capas/11-sql-3fn-analytics.png" width="49%" alt="SQL 3FN Analytics" />
   </a><br/>
-  <b>Estacionamento .NET</b> — C#, .NET 10, Mercosul Plates, Pricing Policies &amp; xUnit
+  <b>SQL 3FN Analytics</b> — Normalized 3NF, CTEs &amp; Window Functions
 </p>
 </details>
 
