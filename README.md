@@ -64,6 +64,9 @@ that keeps the systems running.
   <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
   <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square" alt="REST APIs" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
@@ -114,8 +117,10 @@ Kubernetes and microservices deployed to Azure and AWS. The **Back-End Java Care
 extends that foundation into Java, Spring Boot, Spring Security (JWT/OAuth2/2FA), Spring
 Data JPA, Spring Cloud microservices, RabbitMQ and Apache Kafka (Avro / Schema Registry),
 reactive applications with Quarkus (`Uni`/`Multi`), Redis caching, GraalVM Native Image
-(AoT), automated & integration testing (MapStruct, Testcontainers, WireMock), Go/Gin CI,
-and AWS CDK infrastructure.
+(AoT), end-to-end observability (structured JSON logs with correlation/trace IDs,
+Micrometer/Prometheus metrics, OpenTelemetry + Jaeger, Loki and Grafana), automated &
+integration testing (MapStruct, Testcontainers, WireMock), Go/Gin CI, and AWS CDK
+infrastructure.
 
 <br/>
 
