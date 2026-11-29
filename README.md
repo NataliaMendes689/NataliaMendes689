@@ -69,6 +69,8 @@ that keeps the systems running.
   <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" />
   <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square" alt="REST APIs" />
   <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" />
+  <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" />
   <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" />
 </p>
 
@@ -109,26 +111,31 @@ and are getting more attention every year.
 | **Back-End .NET Career — Level 2** (Performance, Testing & Advanced Architecture) | 16/16 released courses completed (awaiting unreleased AI module & checkpoint) | Alura · 2026 |
 | **Back-End .NET Career — Level 3** (Microservices, Cloud & Technical Leadership) | 143 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d376b811-e204-439f-8d04-5cfa127b855d) | Alura · 2026 |
 | **Back-End Java Career — Level 1** (Web Applications with Java & Spring) | 164 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d73539d5-6400-4412-9ca1-f2e5e28fbdc8) | Alura · 2026 |
+| **Back-End Java Career — Level 2** (Secure APIs, Microservices & CI/CD) | 152 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/3a63e5aa-fd97-49b6-8342-3339ea0291a3) | Alura · 2026 |
 
 The **Back-End .NET Career** spans the full three-level track — from OOP, Web APIs
 and Identity through memory/async performance, SOLID, refactoring, automated testing,
 ASP.NET Core security, Docker/CI/CD, Clean Architecture, strategic & tactical DDD,
 Kubernetes and microservices deployed to Azure and AWS. The **Back-End Java Career**
-extends that foundation into Java, Spring Boot, Spring Security (JWT/OAuth2/2FA), Spring
-Data JPA, Spring Cloud microservices, RabbitMQ and Apache Kafka (Avro / Schema Registry),
-reactive applications with Quarkus (`Uni`/`Multi`), Redis caching, GraalVM Native Image
-(AoT), end-to-end observability (structured JSON logs with correlation/trace IDs,
-Micrometer/Prometheus metrics, OpenTelemetry + Jaeger, Loki and Grafana), automated &
-integration testing (MapStruct, Testcontainers, WireMock), Go/Gin CI, and AWS CDK
-infrastructure.
+(with **Level 1 & Level 2 completed** and **Level 3 in progress**) covers Spring Boot 3
+REST APIs, Swagger/OpenAPI, Spring Data JPA, Spring Security (RBAC, JWT, OAuth2 with
+GitHub/Google and 2FA), Spring Cloud microservices, RabbitMQ, AWS CDK deployment,
+integration testing (MapStruct, Testcontainers, WireMock) and Docker/GitHub Actions
+CI/CD — extended into reactive Quarkus (`Uni`/`Multi`), Apache Kafka (Avro / Schema
+Registry), Redis caching, GraalVM Native Image (AoT), end-to-end observability
+(structured JSON logs with correlation/trace IDs, Micrometer/Prometheus metrics,
+OpenTelemetry + Jaeger, Loki and Grafana), JVM profiling (VisualVM, JFR & JMC), Go/Gin
+APIs and modular AWS Terraform IaC.
 
 <br/>
 
 ### 📁 On this account
 
 Study and coursework repositories — including [`Jorned`](https://github.com/NataliaMendes689/Jorned)
-for .NET, Java (Spring Boot & reactive Quarkus/GraalVM), Go, SQL and infrastructure
-projects. Professional work is proprietary and not published here.
+for .NET, Java (Spring Boot, reactive Quarkus/GraalVM/JFR & messaging), Go, SQL and
+Terraform infrastructure projects, and [`Faculdade`](https://github.com/NataliaMendes689/Faculdade)
+for CS/ADS degree coursework in C, C#, Java and Python. Professional work is
+proprietary and not published here.
 
 <br/>
 
