@@ -59,7 +59,10 @@ that keeps the systems running.
 <p align="center">
   <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" />
   <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring WebFlux" />
+  <img src="https://img.shields.io/badge/Spring%20Batch-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Batch" />
   <img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white" alt="Quarkus" />
+  <img src="https://img.shields.io/badge/LangChain4j-2B6CB0?style=flat-square" alt="LangChain4j" />
   <img src="https://img.shields.io/badge/GraalVM%20Native-F29111?style=flat-square&logo=openjdk&logoColor=white" alt="GraalVM Native" />
   <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" />
   <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" />
@@ -113,17 +116,21 @@ and are getting more attention every year.
 | **Back-End .NET Career — Level 3** (Microservices, Cloud & Technical Leadership) | 143 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d376b811-e204-439f-8d04-5cfa127b855d) | Alura · 2026 |
 | **Back-End Java Career — Level 1** (Web Applications with Java & Spring) | 164 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d73539d5-6400-4412-9ca1-f2e5e28fbdc8) | Alura · 2026 |
 | **Back-End Java Career — Level 2** (Secure APIs, Microservices & CI/CD) | 152 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/3a63e5aa-fd97-49b6-8342-3339ea0291a3) | Alura · 2026 |
+| **Back-End Java Career — Level 3** (Reactive Systems, Observability & Advanced Architecture) | 144 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/b12b0f64-45fc-4659-bcb9-0b86ecdbbc09) | Alura · 2026 |
+| **Back-End Java Career — Full Track** (Base + Levels 1–3 Completed) | 468 hours · 47 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/44f87d36-87d1-40b2-81b2-4baa7f23e4bb) | Alura · 2026 |
 
 The **Back-End .NET Career** spans the full three-level track — from OOP, Web APIs
 and Identity through memory/async performance, SOLID, refactoring, automated testing,
 ASP.NET Core security, Docker/CI/CD, Clean Architecture, strategic & tactical DDD,
 Kubernetes and microservices deployed to Azure and AWS. The **Back-End Java Career**
-(with **Level 1 & Level 2 completed** and **Level 3 in progress**) covers Spring Boot 3
-REST APIs, Swagger/OpenAPI, Spring Data JPA, Spring Security (RBAC, JWT, OAuth2 with
-GitHub/Google and 2FA), Spring Cloud microservices, RabbitMQ, AWS CDK deployment,
-integration testing (MapStruct, Testcontainers, WireMock) and Docker/GitHub Actions
-CI/CD — extended into reactive Quarkus (`Uni`/`Multi`), Apache Kafka (Avro / Schema
-Registry), Redis caching, GraalVM Native Image (AoT), end-to-end observability
+(completed end-to-end across all three levels — **468 hours, 47 courses**) covers
+Spring Boot 3 REST APIs, reactive **Spring WebFlux**, **Spring Batch** batch processing,
+Swagger/OpenAPI, Spring Data JPA, Spring Security (RBAC, JWT, OAuth2 with GitHub/Google
+and 2FA), Spring Cloud microservices, RabbitMQ, AWS CDK deployment, **LangChain4j** AI
+agents in Java, polyglot persistence, integration testing (MapStruct, Testcontainers,
+WireMock) and continuous delivery with rollback and load testing across EC2, Amazon ECS
+and Kubernetes — extended into reactive Quarkus (`Uni`/`Multi`), Apache Kafka (Avro /
+Schema Registry), Redis caching, GraalVM Native Image (AoT), end-to-end observability
 (structured JSON logs with correlation/trace IDs, Micrometer/Prometheus metrics,
 OpenTelemetry + Jaeger, Loki and Grafana), JVM profiling (VisualVM, JFR & JMC), Go/Gin
 APIs and modular AWS Terraform IaC.
