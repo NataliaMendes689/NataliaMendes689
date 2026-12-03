@@ -202,10 +202,24 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/Alura/Carreira">
-        <img src="assets/capas/05-cursosonline-dotnet.png" width="100%" alt="CursosOnline API" />
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Python/DIO/ApiBancaria">
+        <img src="assets/capas/18-api-bancaria-fastapi.png" width="100%" alt="Async Banking API" />
       </a><br/>
-      <b>CursosOnline API</b> — C#, .NET, Entity Framework Core &amp; Docker
+      <b>Async Banking API</b> — FastAPI, SQLAlchemy 2 Async, Alembic &amp; Optimistic Locking
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/DeteccaoYolo">
+        <img src="assets/capas/15-deteccao-yolo.png" width="100%" alt="YOLO Smart Sensor" />
+      </a><br/>
+      <b>YOLO Smart Sensor</b> — YOLO11n Transfer Learning, COCO Subset &amp; Presence Hysteresis
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/TransferLearning">
+        <img src="assets/capas/14-transfer-learning-vgg16-onnx.png" width="100%" alt="Transfer Learning" />
+      </a><br/>
+      <b>Transfer Learning</b> — PyTorch, Frozen VGG16 vs MobileNetV3 &amp; ONNX
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/NataliaMendes689/Infrastructure">
@@ -228,10 +242,38 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
       <b>ForumHub API</b> — Spring Security, OAuth2, JWT &amp; 2FA
     </td>
     <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/DIO/Board">
+        <img src="assets/capas/16-board-java-jdbc.png" width="100%" alt="Task Board" />
+      </a><br/>
+      <b>Task Board</b> — Pure JDBC, Explicit Transactions, Flyway &amp; JUnit 5
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/Alura/Carreira">
+        <img src="assets/capas/05-cursosonline-dotnet.png" width="100%" alt="CursosOnline API" />
+      </a><br/>
+      <b>CursosOnline API</b> — C#, .NET, Entity Framework Core &amp; Docker
+    </td>
+    <td width="50%" align="center">
       <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/Estacionamento">
         <img src="assets/capas/13-estacionamento-dotnet.png" width="100%" alt="Estacionamento .NET" />
       </a><br/>
       <b>Estacionamento .NET 10</b> — Mercosul Plates, Pricing Policies &amp; xUnit
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/CadastroFuncionariosAzure">
+        <img src="assets/capas/17-rh-azure-dotnet.png" width="100%" alt="HR on Azure" />
+      </a><br/>
+      <b>HR on Azure</b> — .NET, SQL &amp; Azure Table Storage Audit Log
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Docker/DIO/ClusterSwarm">
+        <img src="assets/capas/19-cluster-swarm-docker.png" width="100%" alt="Docker Swarm Cluster" />
+      </a><br/>
+      <b>Docker Swarm Cluster</b> — Vagrant, Idempotent Provisioning &amp; CI-Tested Stack
     </td>
   </tr>
   <tr>
@@ -260,48 +302,6 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
         <img src="assets/capas/12-dotnet10-payroll-toolkit.png" width="100%" alt="Payroll &amp; Toolkit .NET 10" />
       </a><br/>
       <b>Payroll &amp; Toolkit .NET 10</b> — Clean Domain, Span &amp; xUnit
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/TransferLearning">
-        <img src="assets/capas/14-transfer-learning-vgg16-onnx.png" width="100%" alt="Transfer Learning" />
-      </a><br/>
-      <b>Transfer Learning</b> — PyTorch, Frozen VGG16 vs MobileNetV3 &amp; ONNX
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/DeteccaoYolo">
-        <img src="assets/capas/15-deteccao-yolo.png" width="100%" alt="YOLO Smart Sensor" />
-      </a><br/>
-      <b>YOLO Smart Sensor</b> — YOLO11n Transfer Learning, COCO Subset &amp; Presence Hysteresis
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Python/DIO/ApiBancaria">
-        <img src="assets/capas/18-api-bancaria-fastapi.png" width="100%" alt="Async Banking API" />
-      </a><br/>
-      <b>Async Banking API</b> — FastAPI, SQLAlchemy 2 Async, Alembic &amp; Optimistic Locking
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/DIO/Board">
-        <img src="assets/capas/16-board-java-jdbc.png" width="100%" alt="Task Board" />
-      </a><br/>
-      <b>Task Board</b> — Pure JDBC, Explicit Transactions, Flyway &amp; JUnit 5
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/CadastroFuncionariosAzure">
-        <img src="assets/capas/17-rh-azure-dotnet.png" width="100%" alt="HR on Azure" />
-      </a><br/>
-      <b>HR on Azure</b> — .NET, SQL &amp; Azure Table Storage Audit Log
-    </td>
-    <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Docker/DIO/ClusterSwarm">
-        <img src="assets/capas/19-cluster-swarm-docker.png" width="100%" alt="Docker Swarm Cluster" />
-      </a><br/>
-      <b>Docker Swarm Cluster</b> — Vagrant, Idempotent Provisioning &amp; CI-Tested Stack
     </td>
   </tr>
 </table>
