@@ -135,6 +135,36 @@ Schema Registry), Redis caching, GraalVM Native Image (AoT), end-to-end observab
 OpenTelemetry + Jaeger, Loki and Grafana), JVM profiling (VisualVM, JFR & JMC), Go/Gin
 APIs and modular AWS Terraform IaC.
 
+
+#### Alura Degrees
+
+| Degree | Hours | Certificate |
+| --- | :-: | :-: |
+| **Software Engineering** (requirements, agile, quality &amp; architecture) | 86h | [Verify](https://cursos.alura.com.br/degree/certificate/91ec2d4f-0fed-4640-bc94-d17e41a15e4b) |
+| **Continuous Integration &amp; Continuous Delivery** | 48h | [Verify](https://cursos.alura.com.br/degree/certificate/51dd1f69-4235-4e7a-9395-7460433e8b7b) |
+| **Java with Spring Security** | 40h | [Verify](https://cursos.alura.com.br/degree/certificate/bc5a9b22-1703-4aeb-9148-59dd2e04c7e3) |
+| **Java Web Applications with Spring Boot** | 40h | [Verify](https://cursos.alura.com.br/degree/certificate/35bdde37-3aa6-40c8-9c24-47f7ba46c153) |
+| **Java Microservices with Spring &amp; RabbitMQ** | 38h | [Verify](https://cursos.alura.com.br/degree/certificate/adfc559b-1e74-415b-b583-9ecd088b8c1b) |
+| **.NET Architecture — from Code to Cloud Deploy** | 38h | [Verify](https://cursos.alura.com.br/degree/certificate/e7919143-cd08-4bfc-be0d-17788b37131d) |
+| **Microservices &amp; RabbitMQ with .NET** | 24h | [Verify](https://cursos.alura.com.br/degree/certificate/362aa711-4778-41b1-95dc-f92a666166a6) |
+| **Java &amp; Spring — WebFlux and Spring Batch** | 18h | [Verify](https://cursos.alura.com.br/degree/certificate/80d80ab6-3148-4a4d-8e2b-33ad50676f52) |
+
+#### DIO Bootcamps
+
+| Bootcamp | Hours | Certificate |
+| --- | :-: | :-: |
+| **.NET Developer** | 93h | [2KZ9MUWV](https://hermes.dio.me/certificates/2KZ9MUWV.pdf) |
+| **Java Fundamentals** | 45h | [DBO4IR7M](https://hermes.dio.me/certificates/DBO4IR7M.pdf) |
+| **JavaScript Developer** | 39h | [P5VITCQC](https://hermes.dio.me/certificates/P5VITCQC.pdf) |
+| **Python Backend Developer** | 35h | [SNHPSS9V](https://hermes.dio.me/certificates/SNHPSS9V.pdf) |
+| **UI/UX Designer** | 30h | [FULS9ZX1](https://hermes.dio.me/certificates/FULS9ZX1.pdf) |
+| **Python Fundamentals** | 26h | [8H2BZMXM](https://hermes.dio.me/certificates/8H2BZMXM.pdf) |
+| **HTML Web Developer** | 21h | [JSAWNXB2](https://hermes.dio.me/certificates/JSAWNXB2.pdf) |
+| **Docker Fundamentals** | 15h | [9E7XC4VE](https://hermes.dio.me/certificates/9E7XC4VE.pdf) |
+
+Each DIO bootcamp challenge is delivered in [`Jorned`](https://github.com/NataliaMendes689/Jorned) twice: the submission as the
+challenge asks, and a `melhorando-repos/` rewrite with tests, coverage gates and CI.
+
 <br/>
 
 ### 🚀 Featured Projects
@@ -187,7 +217,7 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
 </table>
 
 <details>
-<summary><b>📂 More Projects (Security, .NET 10, Python/Flask, Go, C17 &amp; SQL)</b></summary>
+<summary><b>📂 More Projects (Computer Vision, Security, .NET, Python, Go, Docker, C17 &amp; SQL)</b></summary>
 <br/>
 <table>
   <tr>
@@ -230,6 +260,48 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
         <img src="assets/capas/12-dotnet10-payroll-toolkit.png" width="100%" alt="Payroll &amp; Toolkit .NET 10" />
       </a><br/>
       <b>Payroll &amp; Toolkit .NET 10</b> — Clean Domain, Span &amp; xUnit
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/TransferLearning">
+        <img src="assets/capas/14-transfer-learning-vgg16-onnx.png" width="100%" alt="Transfer Learning" />
+      </a><br/>
+      <b>Transfer Learning</b> — PyTorch, Frozen VGG16 vs MobileNetV3 &amp; ONNX
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/DeteccaoYolo">
+        <img src="assets/capas/15-deteccao-yolo.png" width="100%" alt="YOLO Smart Sensor" />
+      </a><br/>
+      <b>YOLO Smart Sensor</b> — YOLO11n Transfer Learning, COCO Subset &amp; Presence Hysteresis
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Python/DIO/ApiBancaria">
+        <img src="assets/capas/18-api-bancaria-fastapi.png" width="100%" alt="Async Banking API" />
+      </a><br/>
+      <b>Async Banking API</b> — FastAPI, SQLAlchemy 2 Async, Alembic &amp; Optimistic Locking
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/DIO/Board">
+        <img src="assets/capas/16-board-java-jdbc.png" width="100%" alt="Task Board" />
+      </a><br/>
+      <b>Task Board</b> — Pure JDBC, Explicit Transactions, Flyway &amp; JUnit 5
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/CadastroFuncionariosAzure">
+        <img src="assets/capas/17-rh-azure-dotnet.png" width="100%" alt="HR on Azure" />
+      </a><br/>
+      <b>HR on Azure</b> — .NET, SQL &amp; Azure Table Storage Audit Log
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Docker/DIO/ClusterSwarm">
+        <img src="assets/capas/19-cluster-swarm-docker.png" width="100%" alt="Docker Swarm Cluster" />
+      </a><br/>
+      <b>Docker Swarm Cluster</b> — Vagrant, Idempotent Provisioning &amp; CI-Tested Stack
     </td>
   </tr>
 </table>
