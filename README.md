@@ -154,9 +154,14 @@ APIs and modular AWS Terraform IaC.
 | Bootcamp | Hours | Certificate |
 | --- | :-: | :-: |
 | **.NET Developer** | 93h | [2KZ9MUWV](https://hermes.dio.me/certificates/2KZ9MUWV.pdf) |
+| **Java Developer** | 76h | [PVQSOKZ5](https://hermes.dio.me/certificates/PVQSOKZ5.pdf) |
+| **SQL Database Specialist** | 72h | [QUDSQ9LH](https://hermes.dio.me/certificates/QUDSQ9LH.pdf) |
+| **IoT Specialist** | 60h | [OE4903VV](https://hermes.dio.me/certificates/OE4903VV.pdf) |
 | **Java Fundamentals** | 45h | [DBO4IR7M](https://hermes.dio.me/certificates/DBO4IR7M.pdf) |
+| **CSS Web Developer** | 43h | [QSD5TR7L](https://hermes.dio.me/certificates/QSD5TR7L.pdf) |
 | **JavaScript Developer** | 39h | [P5VITCQC](https://hermes.dio.me/certificates/P5VITCQC.pdf) |
 | **Python Backend Developer** | 35h | [SNHPSS9V](https://hermes.dio.me/certificates/SNHPSS9V.pdf) |
+| **Node.js Fundamentals** | 30h | [UNAAPCUL](https://hermes.dio.me/certificates/UNAAPCUL.pdf) |
 | **UI/UX Designer** | 30h | [FULS9ZX1](https://hermes.dio.me/certificates/FULS9ZX1.pdf) |
 | **Python Fundamentals** | 26h | [8H2BZMXM](https://hermes.dio.me/certificates/8H2BZMXM.pdf) |
 | **HTML Web Developer** | 21h | [JSAWNXB2](https://hermes.dio.me/certificates/JSAWNXB2.pdf) |
@@ -202,10 +207,10 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Python/DIO/ApiBancaria">
-        <img src="assets/capas/18-api-bancaria-fastapi.png" width="100%" alt="Async Banking API" />
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/AssistenteVoz">
+        <img src="assets/capas/20-assistente-voz-iot.png" width="100%" alt="Offline Voice Assistant" />
       </a><br/>
-      <b>Async Banking API</b> — FastAPI, SQLAlchemy 2 Async, Alembic &amp; Optimistic Locking
+      <b>Offline Voice Assistant</b> — Vosk, NumPy MLP, CRC-8 Serial Protocol &amp; C Firmware
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/DeteccaoYolo">
@@ -216,10 +221,10 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/TransferLearning">
-        <img src="assets/capas/14-transfer-learning-vgg16-onnx.png" width="100%" alt="Transfer Learning" />
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Python/DIO/ApiBancaria">
+        <img src="assets/capas/18-api-bancaria-fastapi.png" width="100%" alt="Async Banking API" />
       </a><br/>
-      <b>Transfer Learning</b> — PyTorch, Frozen VGG16 vs MobileNetV3 &amp; ONNX
+      <b>Async Banking API</b> — FastAPI, SQLAlchemy 2 Async, Alembic &amp; Optimistic Locking
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/NataliaMendes689/Infrastructure">
@@ -228,10 +233,24 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
       <b>AWS WordPress IaC</b> — Terraform, Ansible, Prometheus &amp; Grafana
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/IoT/DIO/TransferLearning">
+        <img src="assets/capas/14-transfer-learning-vgg16-onnx.png" width="100%" alt="Transfer Learning" />
+      </a><br/>
+      <b>Transfer Learning</b> — PyTorch, Frozen VGG16 vs MobileNetV3 &amp; ONNX
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/SQL/DIO/TransacoesBackup">
+        <img src="assets/capas/21-transacoes-backup-mysql.png" width="100%" alt="MySQL Transactions &amp; Backup" />
+      </a><br/>
+      <b>MySQL Transactions &amp; Backup</b> — Savepoints, Row Locks, Deadlocks &amp; mysqldump Round Trip
+    </td>
+  </tr>
 </table>
 
 <details>
-<summary><b>📂 More Projects (Computer Vision, Security, .NET, Python, Go, Docker, C17 &amp; SQL)</b></summary>
+<summary><b>📂 More Projects (Spring, .NET, TypeScript, Docker, Go, C17, Python &amp; SQL)</b></summary>
 <br/>
 <table>
   <tr>
@@ -242,10 +261,24 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
       <b>ForumHub API</b> — Spring Security, OAuth2, JWT &amp; 2FA
     </td>
     <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/DIO/AcademiaDigital">
+        <img src="assets/capas/22-academia-digital-jpa.png" width="100%" alt="Digital Gym API" />
+      </a><br/>
+      <b>Digital Gym API</b> — Spring Data JPA, Flyway &amp; N+1-Free Queries
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
       <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/DIO/Board">
         <img src="assets/capas/16-board-java-jdbc.png" width="100%" alt="Task Board" />
       </a><br/>
       <b>Task Board</b> — Pure JDBC, Explicit Transactions, Flyway &amp; JUnit 5
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/TypeScript/DIO/ChampionsApi">
+        <img src="assets/capas/23-champions-api-express.png" width="100%" alt="Champions API" />
+      </a><br/>
+      <b>Champions API</b> — Layered Express, zod, RFC 9457 &amp; Vitest
     </td>
   </tr>
   <tr>
@@ -256,10 +289,10 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
       <b>CursosOnline API</b> — C#, .NET, Entity Framework Core &amp; Docker
     </td>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/Estacionamento">
-        <img src="assets/capas/13-estacionamento-dotnet.png" width="100%" alt="Estacionamento .NET" />
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Java/DIO/PadroesProjeto">
+        <img src="assets/capas/24-padroes-projeto-spring.png" width="100%" alt="Design Patterns" />
       </a><br/>
-      <b>Estacionamento .NET 10</b> — Mercosul Plates, Pricing Policies &amp; xUnit
+      <b>Design Patterns</b> — GoF in Pure Java, Spring Boot, Chain, Proxy &amp; Adapter
     </td>
   </tr>
   <tr>
@@ -278,10 +311,10 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
   </tr>
   <tr>
     <td width="50%" align="center">
-      <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Unisa/Projeto%20Integrador%20-%20Programação%20WEB">
-        <img src="assets/capas/09-calc3d-flask-python.png" width="100%" alt="Calc3D Web" />
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/.NET/DIO/Estacionamento">
+        <img src="assets/capas/13-estacionamento-dotnet.png" width="100%" alt="Estacionamento .NET" />
       </a><br/>
-      <b>Calc3D Web</b> — Python, Flask, SQLite &amp; Pytest
+      <b>Estacionamento .NET 10</b> — Mercosul Plates, Pricing Policies &amp; xUnit
     </td>
     <td width="50%" align="center">
       <a href="https://github.com/NataliaMendes689/Jorned/tree/main/Go/IntegracaoContinua">
@@ -304,13 +337,21 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
       <b>Payroll &amp; Toolkit .NET 10</b> — Clean Domain, Span &amp; xUnit
     </td>
   </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Faculdade/tree/main/Unisa/Projeto%20Integrador%20-%20Programação%20WEB">
+        <img src="assets/capas/09-calc3d-flask-python.png" width="100%" alt="Calc3D Web" />
+      </a><br/>
+      <b>Calc3D Web</b> — Python, Flask, SQLite &amp; Pytest
+    </td>
+    <td width="50%" align="center">
+      <a href="https://github.com/NataliaMendes689/Jorned/tree/main/SQL/melhorando-repos">
+        <img src="assets/capas/11-sql-3fn-analytics.png" width="100%" alt="SQL 3FN Analytics" />
+      </a><br/>
+      <b>SQL 3FN Analytics</b> — Normalized 3NF, CTEs &amp; Window Functions
+    </td>
+  </tr>
 </table>
-<p align="center">
-  <a href="https://github.com/NataliaMendes689/Jorned/tree/main/SQL/melhorando-repos">
-    <img src="assets/capas/11-sql-3fn-analytics.png" width="49%" alt="SQL 3FN Analytics" />
-  </a><br/>
-  <b>SQL 3FN Analytics</b> — Normalized 3NF, CTEs &amp; Window Functions
-</p>
 </details>
 
 <br/>
