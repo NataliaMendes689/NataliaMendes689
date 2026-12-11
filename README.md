@@ -119,13 +119,13 @@ and are getting more attention every year.
 
 | Track | Scope & Status | Source |
 | --- | --- | --- |
-| **Back-End .NET Career — Level 1** (OOP, Data & Web) | 161 hours · 17 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/9d41f751-7c39-496e-b7c4-a5675fc864fc) | Alura · 2026 |
-| **Back-End .NET Career — Level 2** (Performance, Testing & Advanced Architecture) | 16/16 released courses completed (awaiting unreleased AI module & checkpoint) | Alura · 2026 |
-| **Back-End .NET Career — Level 3** (Microservices, Cloud & Technical Leadership) | 143 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d376b811-e204-439f-8d04-5cfa127b855d) | Alura · 2026 |
-| **Back-End Java Career — Level 1** (Web Applications with Java & Spring) | 164 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d73539d5-6400-4412-9ca1-f2e5e28fbdc8) | Alura · 2026 |
-| **Back-End Java Career — Level 2** (Secure APIs, Microservices & CI/CD) | 152 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/3a63e5aa-fd97-49b6-8342-3339ea0291a3) | Alura · 2026 |
-| **Back-End Java Career — Level 3** (Reactive Systems, Observability & Advanced Architecture) | 144 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/b12b0f64-45fc-4659-bcb9-0b86ecdbbc09) | Alura · 2026 |
-| **Back-End Java Career — Full Track** (Base + Levels 1–3 Completed) | 468 hours · 47 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/44f87d36-87d1-40b2-81b2-4baa7f23e4bb) | Alura · 2026 |
+| **Back-End .NET Career — Level 1** (OOP, Data & Web) | 161 hours · 17 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/9d41f751-7c39-496e-b7c4-a5675fc864fc) | Alura |
+| **Back-End .NET Career — Level 2** (Performance, Testing & Advanced Architecture) | 16/16 released courses completed (awaiting unreleased AI module & checkpoint) | Alura |
+| **Back-End .NET Career — Level 3** (Microservices, Cloud & Technical Leadership) | 143 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d376b811-e204-439f-8d04-5cfa127b855d) | Alura |
+| **Back-End Java Career — Level 1** (Web Applications with Java & Spring) | 164 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/d73539d5-6400-4412-9ca1-f2e5e28fbdc8) | Alura |
+| **Back-End Java Career — Level 2** (Secure APIs, Microservices & CI/CD) | 152 hours · 16 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/3a63e5aa-fd97-49b6-8342-3339ea0291a3) | Alura |
+| **Back-End Java Career — Level 3** (Reactive Systems, Observability & Advanced Architecture) | 144 hours · 14 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/b12b0f64-45fc-4659-bcb9-0b86ecdbbc09) | Alura |
+| **Back-End Java Career — Full Track** (Base + Levels 1–3 Completed) | 468 hours · 47 courses + checkpoints · [Certificate](https://cursos.alura.com.br/career/path/certificate/44f87d36-87d1-40b2-81b2-4baa7f23e4bb) | Alura |
 
 The **Back-End .NET Career** spans the full three-level track — from OOP, Web APIs
 and Identity through memory/async performance, SOLID, refactoring, automated testing,
