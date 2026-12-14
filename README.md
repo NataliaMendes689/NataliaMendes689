@@ -38,29 +38,7 @@ that keeps the systems running.
 
 ### 💻 Stack
 
-| | |
-| --- | --- |
-| **.NET** | <img src="https://img.shields.io/badge/C%23-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="C#" /> <img src="https://img.shields.io/badge/ASP.NET%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="ASP.NET Core" /> <img src="https://img.shields.io/badge/Entity%20Framework%20Core-512BD4?style=flat-square&logo=dotnet&logoColor=white" alt="Entity Framework Core" /> |
-| **Java** | <img src="https://img.shields.io/badge/Java-E76F00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot" /> <img src="https://img.shields.io/badge/Spring%20WebFlux-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring WebFlux" /> <img src="https://img.shields.io/badge/Spring%20Batch-6DB33F?style=flat-square&logo=spring&logoColor=white" alt="Spring Batch" /> <img src="https://img.shields.io/badge/Quarkus-4695EB?style=flat-square&logo=quarkus&logoColor=white" alt="Quarkus" /> <img src="https://img.shields.io/badge/GraalVM%20Native-F29111?style=flat-square&logo=openjdk&logoColor=white" alt="GraalVM Native" /> <img src="https://img.shields.io/badge/LangChain4j-2B6CB0?style=flat-square" alt="LangChain4j" /> |
-| **Python** | <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" /> <img src="https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" /> <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white" alt="PyTorch" /> <img src="https://img.shields.io/badge/YOLO%20%2F%20ONNX-005CED?style=flat-square&logo=onnx&logoColor=white" alt="YOLO / ONNX" /> <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" alt="pytest" /> |
-| **Bancos de dados** | <img src="https://img.shields.io/badge/Oracle%20PL%2FSQL-F80000?style=flat-square" alt="Oracle PL/SQL" /> <img src="https://img.shields.io/badge/PostgreSQL%20PL%2FpgSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL PL/pgSQL" /> <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" /> <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" alt="Redis" /> |
-| **Web** | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/Node.js-5FA04E?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/REST%20APIs-02569B?style=flat-square" alt="REST APIs" /> |
-| **Mensageria** | <img src="https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" alt="Apache Kafka" /> <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white" alt="RabbitMQ" /> |
-| **Cloud & DevOps** | <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Terraform-844FBA?style=flat-square&logo=terraform&logoColor=white" alt="Terraform" /> <img src="https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="CI/CD" /> <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=white" alt="Linux" /> <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" /> |
-| **Observabilidade** | <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" alt="OpenTelemetry" /> <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" /> |
-| **Também** | <img src="https://img.shields.io/badge/Go-00ADD8?style=flat-square&logo=go&logoColor=white" alt="Go" /> <img src="https://img.shields.io/badge/C17-A8B9CC?style=flat-square&logo=c&logoColor=white" alt="C17" /> |
-
-<br/>
-
-### 📊 GitHub Stats
-
-<p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/stats.svg" alt="GitHub stats" />
-  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/langs.svg" alt="Most used languages" />
-</p>
-<p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/streak.svg" alt="Contribution streak" />
-</p>
+<p align="center"><img src="assets/stack.svg" width="100%" alt="Stack: .NET, Java, Python, Oracle PL/SQL, PostgreSQL PL/pgSQL, TypeScript, Kafka, Docker, Kubernetes, AWS" /></p>
 
 <br/>
 
@@ -365,4 +343,16 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
   <a href="https://www.linkedin.com/in/natalia-mendes-2088a7158">
     <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
+</p>
+
+<br/>
+
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/langs.svg" alt="Most used languages" />
+</p>
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/streak.svg" alt="Contribution streak" />
 </p>
