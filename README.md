@@ -121,29 +121,33 @@ APIs and modular AWS Terraform IaC.
 
 | Degree | Hours | Certificate |
 | --- | :-: | :-: |
-| **Software Engineering** (requirements, agile, quality &amp; architecture) | 86h | [Verify](https://cursos.alura.com.br/degree/certificate/91ec2d4f-0fed-4640-bc94-d17e41a15e4b) |
-| **Cybersecurity** (pentest, network security, threat modeling &amp; secure Java web) | 52h | [Verify](https://cursos.alura.com.br/degree/certificate/b8ad4f66-d81c-49e6-9737-093d85a1969c) |
-| **Continuous Integration &amp; Continuous Delivery** | 48h | [Verify](https://cursos.alura.com.br/degree/certificate/51dd1f69-4235-4e7a-9395-7460433e8b7b) |
-| **Java with Spring Security** | 40h | [Verify](https://cursos.alura.com.br/degree/certificate/bc5a9b22-1703-4aeb-9148-59dd2e04c7e3) |
-| **Java Microservices with Spring &amp; RabbitMQ** | 38h | [Verify](https://cursos.alura.com.br/degree/certificate/adfc559b-1e74-415b-b583-9ecd088b8c1b) |
 | **.NET Architecture — from Code to Cloud Deploy** | 38h | [Verify](https://cursos.alura.com.br/degree/certificate/e7919143-cd08-4bfc-be0d-17788b37131d) |
+| **Java Microservices with Spring &amp; RabbitMQ** | 38h | [Verify](https://cursos.alura.com.br/degree/certificate/adfc559b-1e74-415b-b583-9ecd088b8c1b) |
+| **Continuous Integration &amp; Continuous Delivery** | 48h | [Verify](https://cursos.alura.com.br/degree/certificate/51dd1f69-4235-4e7a-9395-7460433e8b7b) |
+| **Microservices &amp; RabbitMQ with .NET** | 24h | [Verify](https://cursos.alura.com.br/degree/certificate/362aa711-4778-41b1-95dc-f92a666166a6) |
+| **Java with Spring Security** | 40h | [Verify](https://cursos.alura.com.br/degree/certificate/bc5a9b22-1703-4aeb-9148-59dd2e04c7e3) |
+| **SQL Foundations** (queries, joins, views &amp; transactions) | 34h | [Verify](https://cursos.alura.com.br/degree/certificate/1ecae8e9-54a9-408a-b7aa-080ba69f05b9) |
 
 <details>
-<summary>More Alura degrees (9)</summary>
+<summary>More Alura degrees (10)</summary>
 
 | Degree | Hours | Certificate |
 | --- | :-: | :-: |
+| **Java &amp; Spring — WebFlux and Spring Batch** | 18h | [Verify](https://cursos.alura.com.br/degree/certificate/80d80ab6-3148-4a4d-8e2b-33ad50676f52) |
 | **Java Web Applications with Spring Boot** | 40h | [Verify](https://cursos.alura.com.br/degree/certificate/35bdde37-3aa6-40c8-9c24-47f7ba46c153) |
-| **Java OOP Fundamentals** | 36h | [Verify](https://cursos.alura.com.br/degree/certificate/4180a47d-ba56-4876-a7d6-81746c6ca0eb) |
 | **Java &amp; Spring Boot** | 32h | [Verify](https://cursos.alura.com.br/degree/certificate/74d4f0e6-d526-4e55-97d3-4030c4049921) |
-| **C# OOP Fundamentals** | 32h | [Verify](https://cursos.alura.com.br/degree/certificate/e5f0cef9-a7eb-4987-a90d-c4f7194e6815) |
+| **Software Engineering** (requirements, agile, quality &amp; architecture) | 86h | [Verify](https://cursos.alura.com.br/degree/certificate/91ec2d4f-0fed-4640-bc94-d17e41a15e4b) |
 | **Java Best Practices** | 30h | [Verify](https://cursos.alura.com.br/degree/certificate/6c5ab556-34f0-4743-b61e-e391e5d11dc1) |
+| **Java OOP Fundamentals** | 36h | [Verify](https://cursos.alura.com.br/degree/certificate/4180a47d-ba56-4876-a7d6-81746c6ca0eb) |
+| **C# OOP Fundamentals** | 32h | [Verify](https://cursos.alura.com.br/degree/certificate/e5f0cef9-a7eb-4987-a90d-c4f7194e6815) |
+| **Cybersecurity** (pentest, network security, threat modeling &amp; secure Java web) | 52h | [Verify](https://cursos.alura.com.br/degree/certificate/b8ad4f66-d81c-49e6-9737-093d85a1969c) |
 | **LGPD &amp; Cybersecurity** | 28h | [Verify](https://cursos.alura.com.br/degree/certificate/cc8d6db1-f369-4eec-ba66-cc55a9a96c3c) |
 | **Information Security Governance** | 28h | [Verify](https://cursos.alura.com.br/degree/certificate/34cd3c41-0256-46b6-915e-0a1883587da9) |
-| **Microservices &amp; RabbitMQ with .NET** | 24h | [Verify](https://cursos.alura.com.br/degree/certificate/362aa711-4778-41b1-95dc-f92a666166a6) |
-| **Java &amp; Spring — WebFlux and Spring Batch** | 18h | [Verify](https://cursos.alura.com.br/degree/certificate/80d80ab6-3148-4a4d-8e2b-33ad50676f52) |
 
 </details>
+
+**Database courses (Alura):** Oracle PL/SQL (procedures, functions, cursors &amp; exceptions), Oracle DML, joins &amp; views,
+PostgreSQL PL/pgSQL, PostgreSQL views, subqueries &amp; functions, and DML/DDL.
 
 #### DIO Bootcamps
 
@@ -152,22 +156,22 @@ APIs and modular AWS Terraform IaC.
 | **.NET Developer** | 93h | [2KZ9MUWV](https://hermes.dio.me/certificates/2KZ9MUWV.pdf) |
 | **Java Developer** | 76h | [PVQSOKZ5](https://hermes.dio.me/certificates/PVQSOKZ5.pdf) |
 | **SQL Database Specialist** | 72h | [QUDSQ9LH](https://hermes.dio.me/certificates/QUDSQ9LH.pdf) |
-| **IoT Specialist** | 60h | [OE4903VV](https://hermes.dio.me/certificates/OE4903VV.pdf) |
-| **Java Fundamentals** | 45h | [DBO4IR7M](https://hermes.dio.me/certificates/DBO4IR7M.pdf) |
+| **Python Backend Developer** | 35h | [SNHPSS9V](https://hermes.dio.me/certificates/SNHPSS9V.pdf) |
+| **Docker Fundamentals** | 15h | [9E7XC4VE](https://hermes.dio.me/certificates/9E7XC4VE.pdf) |
 
 <details>
 <summary>More DIO bootcamps (8)</summary>
 
 | Bootcamp | Hours | Certificate |
 | --- | :-: | :-: |
-| **CSS Web Developer** | 43h | [QSD5TR7L](https://hermes.dio.me/certificates/QSD5TR7L.pdf) |
-| **JavaScript Developer** | 39h | [P5VITCQC](https://hermes.dio.me/certificates/P5VITCQC.pdf) |
-| **Python Backend Developer** | 35h | [SNHPSS9V](https://hermes.dio.me/certificates/SNHPSS9V.pdf) |
 | **Node.js Fundamentals** | 30h | [UNAAPCUL](https://hermes.dio.me/certificates/UNAAPCUL.pdf) |
-| **UI/UX Designer** | 30h | [FULS9ZX1](https://hermes.dio.me/certificates/FULS9ZX1.pdf) |
+| **JavaScript Developer** | 39h | [P5VITCQC](https://hermes.dio.me/certificates/P5VITCQC.pdf) |
+| **IoT Specialist** | 60h | [OE4903VV](https://hermes.dio.me/certificates/OE4903VV.pdf) |
+| **Java Fundamentals** | 45h | [DBO4IR7M](https://hermes.dio.me/certificates/DBO4IR7M.pdf) |
 | **Python Fundamentals** | 26h | [8H2BZMXM](https://hermes.dio.me/certificates/8H2BZMXM.pdf) |
+| **CSS Web Developer** | 43h | [QSD5TR7L](https://hermes.dio.me/certificates/QSD5TR7L.pdf) |
 | **HTML Web Developer** | 21h | [JSAWNXB2](https://hermes.dio.me/certificates/JSAWNXB2.pdf) |
-| **Docker Fundamentals** | 15h | [9E7XC4VE](https://hermes.dio.me/certificates/9E7XC4VE.pdf) |
+| **UI/UX Designer** | 30h | [FULS9ZX1](https://hermes.dio.me/certificates/FULS9ZX1.pdf) |
 
 </details>
 
