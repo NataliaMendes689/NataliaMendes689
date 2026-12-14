@@ -1,14 +1,5 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Natalia Mendes, software engineer" /></p>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/natalia-mendes-2088a7158">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-  </a>
-  <a href="https://www.google.com/maps/place/Sorocaba,+SP">
-    <img src="https://img.shields.io/badge/Sorocaba%20·%20SP%20·%20Brazil-1F2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Sorocaba, SP, Brazil" />
-  </a>
-</p>
-
 ---
 
 ### 👋 About
@@ -341,14 +332,6 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
 
 <br/>
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/natalia-mendes-2088a7158">
-    <img src="https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
-  </a>
-</p>
-
-<br/>
-
 ### 📊 GitHub Stats
 
 <p align="center">
@@ -357,4 +340,15 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
 </p>
 <p align="center">
   <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/streak.svg" alt="Contribution streak" />
+</p>
+
+<br/>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/natalia-mendes-2088a7158">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
+  </a>
+  <a href="https://www.google.com/maps/place/Sorocaba,+SP">
+    <img src="https://img.shields.io/badge/Sorocaba%20·%20SP%20·%20Brazil-1F2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Sorocaba, SP, Brazil" />
+  </a>
 </p>
