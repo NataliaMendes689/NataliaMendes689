@@ -121,6 +121,103 @@ that keeps the systems running.
 
 <br/>
 
+### 🧰 Tools
+
+<table>
+  <tr>
+    <td valign="top" width="415">
+      <b>IDEs &amp; Editors</b><br/><br/>
+      <img height="36" width="40" alt="VS Code" title="VS Code" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" />
+      <img height="36" width="40" alt="Visual Studio" title="Visual Studio" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/visualstudio/visualstudio-plain.svg" />
+      <img height="36" width="40" alt="IntelliJ IDEA" title="IntelliJ IDEA" src="https://cdn.simpleicons.org/intellijidea/white" />
+      <img height="36" width="40" alt="Eclipse" title="Eclipse" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/eclipse/eclipse-original.svg" />
+      <img height="36" width="40" alt="Notepad++" title="Notepad++" src="https://cdn.simpleicons.org/notepadplusplus/90e59a" />
+      <br/><sub>Also: Windows Terminal</sub>
+    </td>
+    <td valign="top" width="415">
+      <b>API &amp; Testing</b><br/><br/>
+      <img height="36" width="40" alt="Postman" title="Postman" src="https://cdn.simpleicons.org/postman/ff6c37" />
+      <img height="36" width="40" alt="Swagger UI" title="Swagger UI" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" />
+      <img height="36" width="40" alt="GraphQL" title="GraphQL" src="https://cdn.simpleicons.org/graphql/e10098" />
+      <img height="36" width="40" alt="gRPC" title="gRPC" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grpc/grpc-original.svg" />
+      <img height="36" width="40" alt="Selenium" title="Selenium" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/selenium/selenium-original.svg" />
+      <img height="36" width="40" alt="Jest" title="Jest" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jest/jest-plain.svg" />
+      <img height="36" width="40" alt="SonarQube" title="SonarQube" src="https://cdn.simpleicons.org/sonarqubeserver/4e9bcd" />
+      <br/><sub>Also: REST Client, grpcurl, xUnit / NUnit, Mockito, Testcontainers</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="415">
+      <b>Frameworks &amp; Libraries</b><br/><br/>
+      <img height="36" width="40" alt="Flask" title="Flask" src="https://cdn.simpleicons.org/flask/white" />
+      <img height="36" width="40" alt="NestJS" title="NestJS" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nestjs/nestjs-original.svg" />
+      <img height="36" width="40" alt="Next.js" title="Next.js" src="https://cdn.simpleicons.org/nextdotjs/white" />
+      <img height="36" width="40" alt="Fastify" title="Fastify" src="https://cdn.simpleicons.org/fastify/white" />
+      <img height="36" width="40" alt="Prisma" title="Prisma" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prisma/prisma-original.svg" />
+      <img height="36" width="40" alt="Pandas" title="Pandas" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pandas/pandas-original.svg" />
+      <img height="36" width="40" alt="Jupyter" title="Jupyter" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jupyter/jupyter-original.svg" />
+      <br/><sub>Also: Spring Security, Entity Framework, NumPy</sub>
+    </td>
+    <td valign="top" width="415">
+      <b>Build &amp; Packages</b><br/><br/>
+      <img height="36" width="40" alt="Maven" title="Maven" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/maven/maven-original.svg" />
+      <img height="36" width="40" alt="Gradle" title="Gradle" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gradle/gradle-original.svg" />
+      <img height="36" alt="npm" title="npm" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/npm/npm-original-wordmark.svg" />
+      <img height="36" width="40" alt="pnpm" title="pnpm" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/pnpm/pnpm-original.svg" />
+      <img height="36" width="40" alt="NuGet" title="NuGet" src="https://cdn.simpleicons.org/nuget/3d9bd8" />
+      <img height="36" width="40" alt="Vite" title="Vite" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vitejs/vitejs-original.svg" />
+      <br/><sub>Also: pip / venv</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="415">
+      <b>DevOps &amp; Cloud</b><br/><br/>
+      <img height="36" width="40" alt="GitLab CI" title="GitLab CI" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/gitlab/gitlab-original.svg" />
+      <img height="36" width="40" alt="Azure DevOps" title="Azure DevOps" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azuredevops/azuredevops-original.svg" />
+      <img height="36" width="40" alt="Ansible" title="Ansible" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" />
+      <img height="36" width="40" alt="Google Cloud" title="Google Cloud" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" />
+      <br/><sub>Also: Docker Compose, AWS Lambda, Azure App Service</sub>
+    </td>
+    <td valign="top" width="415">
+      <b>Database Tools</b><br/><br/>
+      <img height="36" width="40" alt="DBeaver" title="DBeaver" src="https://cdn.simpleicons.org/dbeaver/white" />
+      <br/><sub>Also: pgAdmin, Oracle SQL Developer, SSMS, MySQL Workbench, Redis Insight</sub>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" width="415">
+      <b>Observability &amp; Industrial</b><br/><br/>
+      <img height="36" width="40" alt="Datadog" title="Datadog" src="https://cdn.simpleicons.org/datadog/632ca6" />
+      <img height="36" width="40" alt="MQTT" title="MQTT" src="https://cdn.simpleicons.org/mqtt/a855f7" />
+      <img height="36" width="40" alt="Node-RED" title="Node-RED" src="https://cdn.simpleicons.org/nodered/e05a5a" />
+      <img height="36" width="40" alt="Wireshark" title="Wireshark" src="https://cdn.simpleicons.org/wireshark/1679a7" />
+      <br/><sub>Also: Loki, OPC UA, Modbus, SCADA / WMS / WCS, Kafka UI, RabbitMQ Management, PuTTY / SSH</sub>
+    </td>
+    <td valign="top" width="415">
+      <b>AI Assistants</b><br/><br/>
+      <img height="36" width="40" alt="GitHub Copilot" title="GitHub Copilot" src="https://cdn.simpleicons.org/githubcopilot/white" />
+      <img height="36" width="40" alt="Claude" title="Claude" src="https://cdn.simpleicons.org/claude/d97757" />
+      <img height="36" width="40" alt="Gemini" title="Gemini" src="https://cdn.simpleicons.org/googlegemini/8e75b2" />
+    </td>
+  </tr>
+  <tr>
+    <td valign="top" colspan="2" width="830">
+      <b>Docs &amp; Collaboration</b><br/><br/>
+      <img height="36" width="40" alt="Draw.io" title="Draw.io" src="https://cdn.simpleicons.org/diagramsdotnet/f08705" />
+      <img height="36" width="40" alt="Mermaid" title="Mermaid" src="https://cdn.simpleicons.org/mermaid/ff3670" />
+      <img height="36" width="40" alt="Figma" title="Figma" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/figma/figma-original.svg" />
+      <img height="36" width="40" alt="Miro" title="Miro" src="https://cdn.simpleicons.org/miro/ffd02f" />
+      <img height="36" width="40" alt="Notion" title="Notion" src="https://cdn.simpleicons.org/notion/white" />
+      <img height="36" width="40" alt="Jira" title="Jira" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jira/jira-original.svg" />
+      <img height="36" width="40" alt="Confluence" title="Confluence" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/confluence/confluence-original.svg" />
+      <img height="36" width="40" alt="Trello" title="Trello" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/trello/trello-plain.svg" />
+      <img height="36" width="40" alt="Excalidraw" title="Excalidraw" src="https://cdn.simpleicons.org/excalidraw/6965db" />
+    </td>
+  </tr>
+</table>
+
+<br/>
+
 ### 🎓 Education
 
 | | |
