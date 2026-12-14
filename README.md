@@ -126,7 +126,6 @@ APIs and modular AWS Terraform IaC.
 | **Continuous Integration &amp; Continuous Delivery** | 48h | [Verify](https://cursos.alura.com.br/degree/certificate/51dd1f69-4235-4e7a-9395-7460433e8b7b) |
 | **Microservices &amp; RabbitMQ with .NET** | 24h | [Verify](https://cursos.alura.com.br/degree/certificate/362aa711-4778-41b1-95dc-f92a666166a6) |
 | **Java with Spring Security** | 40h | [Verify](https://cursos.alura.com.br/degree/certificate/bc5a9b22-1703-4aeb-9148-59dd2e04c7e3) |
-| **SQL Foundations** (queries, joins, views &amp; transactions) | 34h | [Verify](https://cursos.alura.com.br/degree/certificate/1ecae8e9-54a9-408a-b7aa-080ba69f05b9) |
 
 <details>
 <summary>More Alura degrees (10)</summary>
