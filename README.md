@@ -67,9 +67,9 @@ that keeps the systems running.
 
 | | |
 | --- | --- |
-| **Analysis and Systems Development** — CST (In progress) | UNISA — Universidade Santo Amaro |
-| **Analysis and Systems Development** | FATEC Sorocaba |
-| **Electronics Technician** | IFSP — Instituto Federal de São Paulo |
+| **Analysis and Systems Development** (In progress) | Universidade Santo Amaro |
+| **Analysis and Systems Development** | Faculdade de Tecnologia de Sorocaba |
+| **Electronics Technician** | Instituto Federal de Educação, Ciência e Tecnologia de São Paulo |
 
 The electronics background is why the shop floor is not a black box to me: before
 writing software for equipment, I was trained on the equipment.
