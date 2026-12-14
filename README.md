@@ -33,7 +33,7 @@ that keeps the systems running.
 
 <table width="100%">
   <tr>
-    <td valign="top" width="440">
+    <td valign="top" width="415">
       <b>Languages</b><br/><br/>
       <img height="36" width="40" alt="C#" title="C#" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/csharp/csharp-original.svg" />
       <img height="36" width="40" alt="Java" title="Java" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" />
@@ -43,7 +43,7 @@ that keeps the systems running.
       <img height="36" alt="Go" title="Go" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/go/go-original-wordmark.svg" />
       <img height="36" width="40" alt="C" title="C" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/c/c-original.svg" />
     </td>
-    <td valign="top" width="440">
+    <td valign="top" width="415">
       <b>Back-end &amp; Frameworks</b><br/><br/>
       <img height="36" width="40" alt=".NET" title=".NET" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/dotnetcore/dotnetcore-original.svg" />
       <img height="36" alt="Spring" title="Spring" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original-wordmark.svg" />
@@ -54,14 +54,14 @@ that keeps the systems running.
     </td>
   </tr>
   <tr>
-    <td valign="top" width="440">
+    <td valign="top" width="415">
       <b>Front-end</b><br/><br/>
       <img height="36" width="40" alt="React" title="React" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" />
       <img height="36" width="40" alt="Angular" title="Angular" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/angular/angular-original.svg" />
       <img height="36" width="40" alt="HTML5" title="HTML5" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" />
       <img height="36" width="40" alt="CSS3" title="CSS3" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" />
     </td>
-    <td valign="top" width="440">
+    <td valign="top" width="415">
       <b>Databases</b><br/><br/>
       <img height="36" alt="Oracle PL/SQL" title="Oracle PL/SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" />
       <img height="36" width="40" alt="PostgreSQL PL/pgSQL" title="PostgreSQL PL/pgSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
@@ -72,14 +72,14 @@ that keeps the systems running.
     </td>
   </tr>
   <tr>
-    <td valign="top" width="440">
+    <td valign="top" width="415">
       <b>Messaging &amp; APIs</b><br/><br/>
       <img height="36" width="40" alt="Apache Kafka" title="Apache Kafka" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" />
       <img height="36" width="40" alt="RabbitMQ" title="RabbitMQ" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" />
       <img height="36" alt="gRPC" title="gRPC" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grpc/grpc-plain.svg" />
       <img height="36" width="40" alt="Swagger" title="Swagger" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" />
     </td>
-    <td valign="top" width="440">
+    <td valign="top" width="415">
       <b>Observability</b><br/><br/>
       <img height="36" width="40" alt="OpenTelemetry" title="OpenTelemetry" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/opentelemetry/opentelemetry-original.svg" />
       <img height="36" width="40" alt="Prometheus" title="Prometheus" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" />
@@ -87,7 +87,7 @@ that keeps the systems running.
     </td>
   </tr>
   <tr>
-    <td valign="top" colspan="2" width="880">
+    <td valign="top" colspan="2" width="830">
       <b>Cloud &amp; DevOps</b><br/><br/>
       <img height="36" width="40" alt="Docker" title="Docker" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" />
       <img height="36" width="40" alt="Kubernetes" title="Kubernetes" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-original.svg" />
