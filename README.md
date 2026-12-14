@@ -57,6 +57,18 @@ that keeps the systems running.
 
 <br/>
 
+### 📊 GitHub Stats
+
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/stats.svg" alt="GitHub stats" />
+  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/langs.svg" alt="Most used languages" />
+</p>
+<p align="center">
+  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/streak.svg" alt="Contribution streak" />
+</p>
+
+<br/>
+
 ### 🎓 Education
 
 | | |
