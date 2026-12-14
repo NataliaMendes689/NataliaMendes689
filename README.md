@@ -40,7 +40,7 @@ that keeps the systems running.
 | | |
 | --- | --- |
 | **Analysis and Systems Development** — CST (In progress) | UNISA — Universidade Santo Amaro |
-| **Analysis and Systems Development** — Foundation coursework | FATEC Sorocaba |
+| **Analysis and Systems Development** | FATEC Sorocaba |
 | **Electronics Technician** | IFSP — Instituto Federal de São Paulo |
 
 The electronics background is why the shop floor is not a black box to me: before
