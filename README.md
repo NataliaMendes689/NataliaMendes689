@@ -19,13 +19,28 @@ that keeps the systems running.
 
 ### 🏭 What I work on
 
-|  | |
-| :-: | --- |
-| 🔌 | **Integrations** — APIs between corporate systems and shop-floor systems |
-| 📦 | **Microservices** — communication between automation equipment and software, adding intelligence to the operation |
-| 🗄️ | **Databases** — modelling, migration and ongoing support |
-| 🖥️ | **Infrastructure** — server build-out, networking, containers and deployment environments |
-| 🧰 | **Internal tooling** — support for technical teams |
+<table>
+  <tr>
+    <td align="center" width="50">🔌</td>
+    <td width="780"><b>Integrations</b> — APIs between corporate systems and shop-floor systems</td>
+  </tr>
+  <tr>
+    <td align="center" width="50">📦</td>
+    <td width="780"><b>Microservices</b> — communication between automation equipment and software, adding intelligence to the operation</td>
+  </tr>
+  <tr>
+    <td align="center" width="50">🗄️</td>
+    <td width="780"><b>Databases</b> — modelling, migration and ongoing support</td>
+  </tr>
+  <tr>
+    <td align="center" width="50">🖥️</td>
+    <td width="780"><b>Infrastructure</b> — server build-out, networking, containers and deployment environments</td>
+  </tr>
+  <tr>
+    <td align="center" width="50">🧰</td>
+    <td width="780"><b>Internal tooling</b> — support for technical teams</td>
+  </tr>
+</table>
 
 <br/>
 
