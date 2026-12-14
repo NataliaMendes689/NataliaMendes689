@@ -80,18 +80,18 @@ that keeps the systems running.
       <b>Databases</b><br/><br/>
       <img height="36" alt="Oracle PL/SQL" title="Oracle PL/SQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" />
       <img height="36" width="40" alt="PostgreSQL PL/pgSQL" title="PostgreSQL PL/pgSQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" />
-      <img height="36" alt="MySQL" title="MySQL" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original-wordmark.svg" />
+      <img height="36" width="40" alt="MySQL" title="MySQL" src="https://cdn.simpleicons.org/mysql/4479A1" />
       <img height="36" alt="SQL Server" title="SQL Server" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-plain-wordmark.svg" />
-      <img height="36" alt="MongoDB" title="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original-wordmark.svg" />
+      <img height="36" width="40" alt="MongoDB" title="MongoDB" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" />
       <img height="36" width="40" alt="Redis" title="Redis" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/redis/redis-original.svg" />
     </td>
   </tr>
   <tr>
     <td valign="top" width="415">
       <b>Messaging &amp; APIs</b><br/><br/>
-      <img height="36" width="40" alt="Apache Kafka" title="Apache Kafka" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/apachekafka/apachekafka-original.svg" />
+      <img height="36" width="40" alt="Apache Kafka" title="Apache Kafka" src="https://cdn.simpleicons.org/apachekafka/white" />
       <img height="36" width="40" alt="RabbitMQ" title="RabbitMQ" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/rabbitmq/rabbitmq-original.svg" />
-      <img height="36" alt="gRPC" title="gRPC" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grpc/grpc-plain.svg" />
+      <img height="36" width="40" alt="gRPC" title="gRPC" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/grpc/grpc-original.svg" />
       <img height="36" width="40" alt="Swagger" title="Swagger" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/swagger/swagger-original.svg" />
     </td>
     <td valign="top" width="415">
@@ -113,8 +113,8 @@ that keeps the systems running.
       <img height="36" alt="Nginx" title="Nginx" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" />
       <img height="36" width="40" alt="Linux" title="Linux" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" />
       <img height="36" width="40" alt="Git" title="Git" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" />
-      <img height="36" width="40" alt="Bash" title="Bash" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" />
-      <img height="36" width="40" alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-plain.svg" />
+      <img height="36" width="40" alt="Bash" title="Bash" src="https://cdn.simpleicons.org/gnubash/white" />
+      <img height="36" width="40" alt="PowerShell" title="PowerShell" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/powershell/powershell-original.svg" />
     </td>
   </tr>
 </table>
