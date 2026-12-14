@@ -363,11 +363,7 @@ Public engineering studies across [`Jorned`](https://github.com/NataliaMendes689
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/stats.svg" alt="GitHub stats" />
-  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/langs.svg" alt="Most used languages" />
-</p>
-<p align="center">
-  <img height="165" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/streak.svg" alt="Contribution streak" />
+  <img width="805" src="https://raw.githubusercontent.com/NataliaMendes689/NataliaMendes689/output/overview.svg" alt="GitHub stats, most used languages and contribution streak" />
 </p>
 
 <br/>

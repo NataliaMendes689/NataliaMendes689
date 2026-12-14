@@ -81,19 +81,20 @@ def card(width, height, body):
             f"<rect x='0.5' y='0.5' rx='6' width='{width - 1}' height='{height - 1}' fill='{BG}' stroke='{BORDER}'/>{body}</svg>")
 
 
-def streak_svg(total, first_day, longest, best_start, best_end, current, today):
+def streak_svg(total, first_day, longest, best_start, best_end, current, today, width=495):
+    c1, c2, c3 = width / 6, width / 2, 5 * width / 6
     def column(x, value, label, sub, color):
         return (f"<text x='{x}' y='92' text-anchor='middle' fill='{color}' font-size='28' font-weight='700'>{value}</text>"
                 f"<text x='{x}' y='124' text-anchor='middle' fill='{color}' font-size='14'>{label}</text>"
                 f"<text x='{x}' y='150' text-anchor='middle' fill='{MUTED}' font-size='12'>{sub}</text>")
-    ring = (f"<circle cx='247' cy='72' r='40' fill='none' stroke='{TITLE}' stroke-width='5'/>"
-            f"<text x='247' y='83' text-anchor='middle' fill='{ACCENT}' font-size='28' font-weight='700'>{current}</text>"
-            f"<text x='247' y='138' text-anchor='middle' fill='{ACCENT}' font-size='14' font-weight='700'>Current Streak</text>"
-            f"<text x='247' y='160' text-anchor='middle' fill='{MUTED}' font-size='12'>{fmt(today)}</text>")
+    ring = (f"<circle cx='{c2:.0f}' cy='72' r='40' fill='none' stroke='{TITLE}' stroke-width='5'/>"
+            f"<text x='{c2:.0f}' y='83' text-anchor='middle' fill='{ACCENT}' font-size='28' font-weight='700'>{current}</text>"
+            f"<text x='{c2:.0f}' y='138' text-anchor='middle' fill='{ACCENT}' font-size='14' font-weight='700'>Current Streak</text>"
+            f"<text x='{c2:.0f}' y='160' text-anchor='middle' fill='{MUTED}' font-size='12'>{fmt(today)}</text>")
     best = f"{fmt(best_start)} - {fmt(best_end)}" if longest else "-"
-    lines = f"<line x1='165' y1='30' x2='165' y2='165' stroke='{BORDER}'/><line x1='330' y1='30' x2='330' y2='165' stroke='{BORDER}'/>"
-    return card(495, 195, column(82, total, "Total Contributions", f"{fmt(first_day)} - Present", TITLE)
-                + ring + column(412, longest, "Longest Streak", best, TITLE).replace(f"font-size='12'>{best}", f"font-size='10.5'>{best}") + lines)
+    lines = f"<line x1='{width/3:.0f}' y1='30' x2='{width/3:.0f}' y2='165' stroke='{BORDER}'/><line x1='{2*width/3:.0f}' y1='30' x2='{2*width/3:.0f}' y2='165' stroke='{BORDER}'/>"
+    return card(width, 195, column(c1, total, "Total Contributions", f"{fmt(first_day)} - Present", TITLE)
+                + ring + column(c3, longest, "Longest Streak", best, TITLE).replace(f"font-size='12'>{best}", f"font-size='10.5'>{best}") + lines)
 
 
 def stats_svg(rows, repos):
@@ -129,6 +130,11 @@ def langs_svg(langs):
     return card(300, 195, body)
 
 
+def nest(svg, x, y):
+    """Places a standalone card inside the overview by turning its root <svg> into a positioned child."""
+    return svg.replace("<svg ", f"<svg x='{x}' y='{y}' ", 1)
+
+
 def main(out):
     profile = graphql(
         "query($u:String!){user(login:$u){createdAt repositories(ownerAffiliations:OWNER,isFork:false,privacy:PUBLIC,first:100){"
@@ -157,6 +163,10 @@ def main(out):
         "stats.svg": stats_svg(rows, profile["repositories"]["totalCount"]),
         "langs.svg": langs_svg(langs),
     }
+    # One combined image keeps the three cards aligned on a single grid: stats + languages on top, streak spanning below.
+    streak_wide = streak_svg(sum(c for _, c in days), first_day, longest, best_start, best_end, current, days[-1][0], width=805)
+    files["overview.svg"] = (f"<svg xmlns='http://www.w3.org/2000/svg' width='805' height='400' viewBox='0 0 805 400'>"
+                             f"{nest(files['stats.svg'], 0, 0)}{nest(files['langs.svg'], 505, 0)}{nest(streak_wide, 0, 205)}</svg>")
     for name, svg in files.items():
         with open(os.path.join(out, name), "w", encoding="utf-8") as f:
             f.write(svg)
