@@ -1,11 +1,6 @@
 <p align="center"><img src="assets/banner.svg" width="100%" alt="Natalia Mendes, software engineer" /></p>
 
 <p align="center">
-  <b>Software Development Engineer</b> · .NET & Java · PostgreSQL & Oracle PL/SQL · Docker & CI/CD<br/>
-  <b>Microservices & Industrial Automation</b>
-</p>
-
-<p align="center">
   <a href="https://www.linkedin.com/in/natalia-mendes-2088a7158">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
