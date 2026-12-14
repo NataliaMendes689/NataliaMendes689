@@ -4,7 +4,9 @@
   <a href="https://www.linkedin.com/in/natalia-mendes-2088a7158">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge" alt="LinkedIn" />
   </a>
-  <img src="https://img.shields.io/badge/Sorocaba%20·%20SP%20·%20Brazil-1F2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Sorocaba, SP, Brazil" />
+  <a href="https://www.google.com/maps/place/Sorocaba,+SP">
+    <img src="https://img.shields.io/badge/Sorocaba%20·%20SP%20·%20Brazil-1F2328?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Sorocaba, SP, Brazil" />
+  </a>
 </p>
 
 ---
