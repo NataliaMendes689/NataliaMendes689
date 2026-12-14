@@ -121,6 +121,53 @@ that keeps the systems running.
 
 <br/>
 
+### 🏛️ Architecture
+
+<table>
+  <tr>
+    <td width="200"><b>Microservices</b></td>
+    <td width="630">services that own their data and talk through events and APIs</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Monolith</b></td>
+    <td width="630">single deployable systems, knowing when one is the right call</td>
+  </tr>
+  <tr>
+    <td width="200"><b>SaaS</b></td>
+    <td width="630">software delivered as a service, built for many customers at once</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Multi-tenancy</b></td>
+    <td width="630">customer isolation on shared infrastructure</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Hexagonal</b></td>
+    <td width="630">ports and adapters, business rules isolated from frameworks</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Clean Architecture</b></td>
+    <td width="630">dependencies pointing inward, domain at the centre</td>
+  </tr>
+  <tr>
+    <td width="200"><b>DDD</b></td>
+    <td width="630">bounded contexts, aggregates, ubiquitous language</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Outbox</b></td>
+    <td width="630">reliable event publishing alongside the database transaction</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Idempotency</b></td>
+    <td width="630">safe retries and duplicate-proof consumers</td>
+  </tr>
+  <tr>
+    <td width="200"><b>Circuit Breaker</b></td>
+    <td width="630">fail fast and recover when a dependency is down</td>
+  </tr>
+</table>
+
+<br/>
+
 ### 🎓 Education
 
 | | |
