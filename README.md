@@ -31,7 +31,7 @@ that keeps the systems running.
 
 ### 💻 Technologies
 
-<table>
+<table width="100%">
   <tr>
     <td valign="top" width="50%">
       <b>Languages</b><br/><br/>
