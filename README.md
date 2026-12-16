@@ -172,7 +172,7 @@ that keeps the systems running.
 
 | | |
 | --- | --- |
-| **Analysis and Systems Development** (In progress) | Universidade Santo Amaro |
+| **Analysis and Systems Development** | Universidade Santo Amaro |
 | **Analysis and Systems Development** | Faculdade de Tecnologia de Sorocaba |
 | **Electronics Technician** | Instituto Federal de Educação, Ciência e Tecnologia de São Paulo |
 
